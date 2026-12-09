@@ -1,3 +1,4 @@
+
 body {
   background-color: #d9ecff;
   color: #0b2545;
@@ -11,9 +12,10 @@ main {
   margin: 0 auto;
 }
 
-.card {
+/* Each section has its own box */
+section {
   background-color: #b8dcff;
-  border-radius: 15px;
+  border: 1px solid black;
   padding: 40px;
   margin-bottom: 30px;
 }
@@ -108,7 +110,6 @@ h4 {
 .picture-size {
   width: 150px;
   height: auto;
-  border-radius: 10px;
-  border: 2px solid #4a90e2;
+  border: 1px solid black;
   margin-bottom: 15px;
 }
