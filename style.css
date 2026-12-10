@@ -113,3 +113,15 @@ h4 {
   border: 1px solid black;
   margin-bottom: 15px;
 }
+
+.skills-col {
+  display: inline-block;
+  width: 45%;
+  vertical-align: top;
+}
+
+.skills-col ul {
+  margin: 10px 0 0 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
